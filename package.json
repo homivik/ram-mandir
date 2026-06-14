@@ -12,7 +12,9 @@
     "start": "strapi start",
     "strapi": "strapi",
     "upgrade": "npx @strapi/upgrade latest",
-    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+    "upgrade:dry": "npx @strapi/upgrade latest --dry",
+    "import:wordpress": "node scripts/import-wordpress.mjs",
+    "seed:wordpress": "IMPORT_WORDPRESS=true strapi develop"
   },
   "dependencies": {
     "@strapi/plugin-cloud": "5.48.0",

@@ -1,0 +1,47 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "Site Settings",
+    "description": "Global site configuration for Visit Ayodhya Ram Mandir"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "required": true,
+      "default": "Visit Ayodhya Ram Mandir"
+    },
+    "tagline": {
+      "type": "string",
+      "default": "JAI SHREE RAM"
+    },
+    "siteUrl": {
+      "type": "string",
+      "default": "https://visitayodhyarammandir.com"
+    },
+    "siteDescription": {
+      "type": "text",
+      "default": "Find all the information about Ayodhya Ram Lala Mandir. Ram Janbhoomi details like Other Things to do in Ayodhya, Places to See in Ayodhya, Dharamsalas and stays in ayodhya and many more such details."
+    },
+    "googleSiteVerification": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "favicon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}
